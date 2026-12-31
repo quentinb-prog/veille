@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Veille Capital Innovation</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icones/180.png">
+<link rel="icon" href="icones/192.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0b1b1c" media="(prefers-color-scheme:dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Veille">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<style>
+@font-face{font-family:Raleway;src:url(fonts/raleway.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1d1e);--ink:light-dark(#111,#eef5f4);--mut:light-dark(#5c6b64,#a3b8b3);--card:light-dark(#edefee,#14302f);--soft:light-dark(#ebf3f1,#11292a);--line:light-dark(#cfd6d3,#2a4a49);--deep:#004a4b;--deep2:light-dark(#004a4b,#0f4546);--tit:light-dark(#007071,#8fd6d2);--acc:light-dark(#009597,#3fbcbb);--s1:light-dark(#286667,#5fb3b1);--s2:light-dark(#99c3b8,#3d6f69);--s3:light-dark(#cdd2d0,#33494a);--bad:light-dark(#c0392b,#ff9a8a);--sel:light-dark(#e1eeee,#1b4241)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Raleway,"Segoe UI",sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h1{font-size:clamp(26px,3.4vw,40px);line-height:1.08;text-wrap:balance}h2{font-size:22px;line-height:1.2;text-wrap:balance}h3{font-size:16px;color:var(--tit)}
+button,input,select,textarea{font:inherit;color:inherit;font-variant-numeric:inherit}
+button{cursor:pointer}a{color:var(--tit)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1320px;margin:auto;padding-inline:max(20px,2.5vw)}.mut{color:var(--mut)}.sm{font-size:14px}[hidden]{display:none!important}
+.btn{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-weight:700}.btn:hover{border-color:var(--acc)}.btn.main{background:var(--deep2);border-color:var(--deep2);color:#fff}
+.f{display:grid;gap:4px;font-size:13px;color:var(--mut)}.f>select,.f>input,.f>textarea{min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-size:16px;width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.p23{stroke-dasharray:3 4;opacity:.75}.q23{stroke:var(--s1);stroke-width:10;opacity:.22}.pt.c23{fill:var(--bg);stroke:var(--s1);stroke-width:2}</style>
+</head>
+<body>
+<style>
+#verrou{min-height:100dvh;background:var(--deep);color:#fff;display:grid;place-items:center;padding:calc(24px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom))}
+#verrou>div{width:min(100%,400px)}#verrou svg{width:56px;height:56px}#verrou h1{font-size:34px;line-height:1.08;margin:18px 0 10px}#verrou p{color:#c9e0dd}
+#vI{border:1px solid #ffffff55;border-radius:14px;padding:16px;margin-top:22px}#vI b{display:block;margin-bottom:4px;color:#fff}
+#vF{margin-top:24px;display:grid;gap:12px}#vF input{font:inherit;font-size:17px;min-height:52px;border:0;border-radius:12px;padding:10px 16px;background:#fff;color:#111;width:100%}
+#vF button,#vP{font:inherit;font-weight:700;min-height:52px;border:0;border-radius:12px;background:#d6eb99;color:#1b2b00;width:100%;cursor:pointer}#vP{margin-top:12px;min-height:44px}#vF button:disabled{opacity:.75}#vG{width:100%;height:6px;accent-color:#d6eb99}#vE{min-height:1.5em;color:#ffd9cf!important;font-weight:600}
+#appli>nav{position:fixed;inset:auto 0 0;z-index:4;display:grid;grid-template-columns:repeat(6,1fr);gap:0;overflow:visible;background:var(--bg);border-top:1px solid var(--line);padding:4px max(6px,env(safe-area-inset-right)) calc(4px + env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left))}
+#appli>nav a{display:grid;justify-items:center;gap:2px;font-size:11.5px;min-width:0;line-height:1.2;color:var(--mut);padding:6px 0;min-height:50px;border-radius:10px}#appli>nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#appli>nav a[aria-current]{background:none;color:var(--tit);font-weight:700}#appli>nav a[aria-current] svg{stroke-width:2.6}
+#appli{padding-bottom:calc(76px + env(safe-area-inset-bottom))}#appli header .wrap{padding-top:calc(12px + env(safe-area-inset-top))}
+.fiche.open{padding-top:calc(16px + env(safe-area-inset-top))!important;padding-bottom:calc(40px + env(safe-area-inset-bottom))!important}
+#appli #toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+#maj{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:4;max-width:520px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--deep);color:#fff;border-radius:14px;padding:12px 14px;font-size:15px}#maj .btn{flex:none;background:#d6eb99;color:#1b2b00;border:0}
+.hc{font-size:14px;color:var(--mut);padding-block:8px 24px}.hc button{font:inherit;background:none;border:0;padding:10px 4px;color:var(--tit);text-decoration:underline;cursor:pointer}
+@media(max-width:700px){#appli .it{grid-template-columns:52px minmax(0,1fr)}#appli .it .r{min-width:0}#appli .it .nl>span{min-width:0}#appli .it .nl{min-width:0;overflow-wrap:anywhere}#appli .it>*{min-width:0}#appli .fiche h2{font-size:23px;overflow-wrap:anywhere}#appli .fiche .big{font-size:38px}#appli .hero{padding-block:6px 20px}#appli .hero p{font-size:15px;line-height:1.4;margin-top:6px}}
+button,a,input,select{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+</style>
+<section id="verrou" hidden><div>
+<svg viewBox="0 0 26 26" aria-hidden="true"><path d="M5 2h8l9 11-9 11H5l9-11z" fill="#d6eb99"/></svg>
+<h1>Veille Capital Innovation</h1>
+<p>Toute la base sur ce téléphone, même sans réseau.</p>
+<div id="vI"><b>Installez d'abord l'app</b>
+<p id="vS">Dans Safari, touchez Partager puis « Sur l'écran d'accueil ». Ouvrez ensuite Veille depuis son icône et entrez le code là-bas.</p>
+<p id="vA">Dans le menu de Chrome, choisissez « Ajouter à l'écran d'accueil ». Ouvrez ensuite Veille depuis son icône.</p>
+<button id="vP" type="button" hidden>Installer</button></div>
+<form id="vF"><label for="vC">Code d'accès</label><input id="vC" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" required><button id="vB">Ouvrir</button><progress id="vG" max="1" value="0" hidden></progress><p id="vE" role="alert"></p></form>
+</div></section>
+
+<div id="appli" hidden>
+<style>
+header{background:var(--bg);color:var(--ink)}
+header .wrap{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;padding-block:12px}
+.logo{font-size:21px;line-height:1.1;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}.logo svg{width:26px;height:26px}
+nav{display:flex;gap:4px;overflow-x:auto}nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 15px;border-radius:22px;min-height:44px}nav a:hover{background:var(--card)}nav a[aria-current]{background:var(--deep);color:#fff;font-weight:700}
+#gq{margin-left:auto;flex:0 1 220px;min-height:44px;border:0;border-radius:10px;padding:8px 14px;background:var(--card);color:var(--ink);font-size:16px}#gq::placeholder{color:var(--mut)}
+.hero{background:var(--card);color:var(--ink);padding-block:26px 30px}.hero h1{color:light-dark(#004a4b,#d6eb99)}.hero p{color:var(--mut);margin-top:10px;max-width:72ch}
+@media(max-width:700px){#gq{flex:1 1 100%;margin:0}nav{order:3;width:100%}nav a{padding:10px 11px}}
+</style>
+<header><div class="wrap">
+<div class="logo"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M5 2h8l9 11-9 11H5l9-11z" fill="#8db600"/></svg>Veille Capital Innovation</div>
+
+<input id="gq" type="search" placeholder="Chercher une société" aria-label="Chercher une société dans la base">
+</div></header>
+<div class="hero" hidden><div class="wrap"><h1 id="h1">Chargement de la veille…</h1><p id="sub">Lecture des opérations.</p></div></div>
+
+<main>
+<style>
+#v-accueil{padding-block:4px 48px}#v-accueil h2{font-size:25px;line-height:1.12;letter-spacing:-.02em}#v-accueil button{font:inherit;color:inherit;text-align:left;background:none;border:0;cursor:pointer}#v-accueil small{font-size:15px}
+.acx,.acy{display:grid;gap:16px;margin-top:16px}.acx{grid-template-columns:minmax(0,2.35fr) minmax(0,1fr)}.acy{grid-template-columns:repeat(3,minmax(0,1fr))}.tu{border-radius:28px;padding:28px}
+.acq{background:var(--card);border-radius:28px;padding:44px 28px 36px;display:grid;justify-items:center;gap:20px;text-align:center}.acq h1{font-size:clamp(32px,4.4vw,56px);letter-spacing:-.03em;font-weight:800;color:light-dark(#004a4b,#d6eb99)}
+#acQ{width:min(100%,780px);display:flex;gap:10px;background:light-dark(#fff,#0b1d1e);border-radius:34px;padding:8px 8px 8px 24px;min-height:66px}#acI{flex:1;border:0;background:none;font-size:18px;outline:0}#acQ:focus-within{outline:3px solid var(--acc)}#v-accueil #acQ button{padding:0 26px;border-radius:26px;background:#c9e265;color:#0c2a1c;font-weight:700}
+#acE{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}#v-accueil #acE button{min-height:44px;padding:0 18px;border:1.5px solid light-dark(#004a4b,#8fd6d2);border-radius:22px;color:light-dark(#004a4b,#8fd6d2)}
+#acP{background:#004a4b;color:#fff}.ach{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;margin-bottom:18px}#acP .ach a{color:#d9ec8f}.acd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px}
+#v-accueil .ac1{background:#0d6162;border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px}.act1{display:flex;justify-content:space-between;align-items:center}.act1 b{font-size:58px;line-height:.9;letter-spacing:-.04em;color:#d9ec8f}.ac1 strong{font-size:26px;line-height:1.1}.acf{font-size:19px;line-height:1.3}.acs{color:#d5e6e4;font-size:15px}.acc{margin-top:auto;padding-top:10px;display:grid;gap:7px;font-size:15px}.acc>span{display:grid;grid-template-columns:5.6em 1fr 1.8em;gap:10px;align-items:center}.acc i{font-style:normal}.acc u{height:9px;border-radius:5px;background:#2c7a7a;overflow:hidden}.acc s{display:block;height:100%;background:#d9ec8f;border-radius:5px}.acc b{text-align:right}
+.acl{display:flex;flex-direction:column}#v-accueil .acl button{flex:1;display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid #2c7a7a;line-height:1.3}.acl strong{font-size:18px}.acl small{color:#d5e6e4}.acl b{font-size:25px;color:#d9ec8f}.acl button:hover strong,.ac1:hover strong,.tu button:hover strong{text-decoration:underline}
+#acN{background:#d3e87a;color:#0c2a1c;display:flex;flex-direction:column}.acg{font-size:80px;line-height:.95;letter-spacing:-.04em;font-weight:800}#v-accueil #acN h2{font-size:20px;line-height:1.25;letter-spacing:0;margin-top:6px}.acb{margin-top:auto;padding-top:18px;display:grid;grid-template-columns:repeat(6,1fr);gap:7px;align-items:end;text-align:center;font-size:14px}.acb i{display:block;background:#9dbb3c;border-radius:7px;margin:3px 0 5px}.acb i.on{background:#004a4b}
+#acS{background:light-dark(#c6e1de,#1d4a4a)}#acF{background:var(--card)}#acT{background:light-dark(#2b3b3b,#1b2b2b);color:#fff}#acT a{color:#d9ec8f;display:inline-block;padding-top:14px}.acy p{font-size:15px;margin:6px 0 12px}#v-accueil .acy button,.tdr{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1.5px solid light-dark(#0000001f,#ffffff24);line-height:1.3}.tdr{border-color:#ffffff2e!important}.acy b{font-size:22px;white-space:nowrap}.acr{text-align:right}#acF h2{margin-bottom:14px}.tdr b{color:#d9ec8f;font-size:20px}.tdr b.bas{color:#ffc08a}
+@media(max-width:1000px){.acx,.acy{grid-template-columns:minmax(0,1fr)}}@media(max-width:700px){.acd{grid-template-columns:minmax(0,1fr);gap:12px}.tu{padding:22px 20px;border-radius:24px}.acq{padding:30px 18px 26px}#acQ{padding-left:18px}#v-accueil #acQ button{padding:0 18px}#acI{font-size:16px}}
+</style>
+<section id="v-accueil" class="wrap">
+<div class="acq"><h1>Quelle start-up cherchez-vous ?</h1><form id="acQ" role="search"><input id="acI" type="text" maxlength="400" aria-label="Décrire la start-up cherchée" placeholder="Un nom, ou une phrase de description"><button>Chercher</button></form><div id="acE"><button type="button">Assurance pour les agents IA</button><button type="button">Lutte contre la fraude en Europe</button><button type="button">Paie et RH en France</button></div></div>
+<div class="acx"><section class="tu" id="acP"><p>Chargement des pépites…</p></section><section class="tu" id="acN"></section></div>
+<div class="acy"><section class="tu" id="acS"></section><section class="tu" id="acF"></section><section class="tu" id="acT"></section></div>
+</section>
+
+<style>
+.bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding-block:20px 12px;align-items:end}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}.chk input{flex:none;width:20px;height:20px;accent-color:var(--deep2)}
+.duo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:start;padding-bottom:48px}
+.plus{display:none}@media(max-width:700px){.plus{display:block}.bar:not(.all)>.mf{display:none}}
+.list{border-top:1px solid var(--line)}
+.it{display:grid;grid-template-columns:52px 1fr;gap:4px 14px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 10px}
+.it:hover{background:var(--soft)}.it[aria-current=true]{background:var(--sel)}
+.nt{grid-row:span 3;width:52px;height:52px;border-radius:10px;display:grid;place-items:center;font-size:20px;font-weight:700;background:var(--card);color:var(--ink)}.nt.hi{background:var(--deep2);color:#fff}.tag.pep{background:#d6eb99;color:#1b2b00}summary{cursor:pointer;min-height:44px;padding-block:10px}.nt.no{font-size:13px;line-height:1.15;text-align:center;font-weight:400;color:var(--mut)}
+.it b{font-size:17px}.it .r{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.it .a{font-weight:700;white-space:nowrap}
+.it .d{font-size:14px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.it .m{font-size:14px}
+.tag{display:inline-block;border-radius:6px;padding:2px 9px;font-size:13px;font-weight:700;background:var(--sel);color:var(--ink)}
+.fiche{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;background:var(--soft);border-radius:16px;padding:24px}
+.fiche .top{display:grid;grid-template-columns:1fr auto;gap:16px}.fiche h2{font-size:30px}.big{font-size:46px;font-weight:700;line-height:1;color:var(--tit);text-align:right}.big small{font-size:16px;font-weight:400;color:var(--mut)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 20px;margin-block:18px}.kv dt{font-size:13px;color:var(--mut)}.kv dd{font-weight:700;overflow-wrap:anywhere}
+.warn{border:1px solid var(--bad);border-radius:10px;padding:10px 14px;font-size:15px;margin-top:14px}
+.nt b{font-size:20px;line-height:1.1}.nt small,td small{display:block;font-size:11px;font-weight:400}.nt{align-content:center}.nt.es{background:none;border:1px solid var(--line);color:var(--mut)}.aj h3 label{font:inherit}.ajl{display:grid;grid-template-columns:1fr 3.2em;gap:14px;align-items:center;margin-top:6px}.ajl input{width:100%;min-height:44px;accent-color:var(--deep2)}.ajl output{font-size:22px;font-weight:700;text-align:right}.aj .btn{margin:10px 0}.aj .cr .h{align-items:baseline}.aj .cr .mo{font-weight:400;font-size:13px;color:var(--mut)}.aj .cr p{margin-top:2px}.nf{border-top:1px solid var(--line);padding-top:12px;margin-top:8px}.nf output{font-size:22px}.lk[data-inc]{background:none;border:0;padding:6px 0;font-size:14px;text-decoration:underline;color:var(--mut);cursor:pointer}.rg{--c:light-dark(#004a4b,#4fb9b4);appearance:none;-webkit-appearance:none;width:100%;height:36px;margin:0;background:none;cursor:pointer;display:block;touch-action:pan-y}.rg::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(to right,var(--c) calc(12px + var(--v)*(100% - 24px)),light-dark(#cfd6d2,#3a4a47) 0)}.rg::-moz-range-track{height:8px;border-radius:4px;background:linear-gradient(to right,var(--c) calc(12px + var(--v)*(100% - 24px)),light-dark(#cfd6d2,#3a4a47) 0)}.rg::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-8px;border-radius:50%;background:var(--bg);border:3px solid var(--c);box-shadow:0 1px 3px #0004}.rg::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--c)}.rg.nul{--c:light-dark(#8a9691,#7d8b87)}.rg.nul::-webkit-slider-runnable-track{background:light-dark(#cfd6d2,#3a4a47)}.rg.nul::-moz-range-track{background:light-dark(#cfd6d2,#3a4a47)}.rg:focus-visible{outline:2px solid var(--c);outline-offset:2px;border-radius:8px}.hd{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.hd [data-sup],.hd [data-ret]{margin-left:auto}.fiche .hd #x{margin-bottom:0}@media(max-width:760px){.hd .btn{padding-inline:11px;font-size:15px}}.nl{display:inline-flex;align-items:center;gap:9px}.lgo{flex:none;width:var(--t);height:var(--t);border-radius:calc(var(--t)*.22);background:#fff;border:1px solid var(--line);overflow:hidden;display:inline-flex;align-items:center;justify-content:center}.lgo i{width:84%;height:84%;background-size:1600% 1600%;background-repeat:no-repeat}.lgo.ini{background:var(--card);color:var(--mut);font-size:calc(var(--t)*.4);font-weight:700;line-height:1}.tl{display:flex;gap:14px;align-items:flex-start}.rf{padding-block:20px 10px}.rb{display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:4px}.rb textarea{font:inherit;font-size:17px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);resize:vertical;min-height:64px}.rb .btn{min-height:64px;padding-inline:22px}.rex{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-bottom:18px}.rex[hidden],.duo[hidden]{display:none}.rex .btn{font-weight:400;font-size:15px}@media(max-width:600px){.rb{grid-template-columns:1fr}.rb .btn{min-height:48px}.fiche .top{gap:8px}.tl{gap:10px}}.btn.sup{color:light-dark(#a3261b,#ff9b8f);border-color:currentColor}td.sl,th.sl{width:44px;padding:0;text-align:center;cursor:default}.sl input{width:20px;height:20px;margin:12px;accent-color:var(--deep2)}#toast button{background:none;border:0;color:inherit;font:inherit;font-weight:700;text-decoration:underline;margin-left:14px;min-height:32px;cursor:pointer}.dec{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.dec .btn{padding-inline:6px}.dec .btn[aria-pressed=true]{background:var(--deep2);color:#fff;border-color:var(--deep2)}
+.reco{background:var(--deep2);color:#fff;border-radius:12px;padding:18px 20px;margin-block:20px;display:grid;gap:12px}.reco h3{color:#99d5d5;font-size:14px}
+.cr{display:grid;gap:14px;margin-top:12px}.cr .h{display:flex;justify-content:space-between;gap:12px;font-weight:700;font-size:15px}.trk{height:8px;border-radius:4px;background:var(--line);margin-block:5px;overflow:hidden}.trk i{display:block;height:100%;background:var(--s1);border-radius:0 4px 4px 0}.cr p{font-size:14px;color:var(--mut)}
+.sec{margin-top:22px}.sec p{margin-top:6px;font-size:15px;max-width:70ch}.src a{display:block;padding-block:5px;font-size:14px;overflow-wrap:anywhere}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}#x{display:none}
+@media(max-width:940px){.duo{grid-template-columns:1fr}.fiche{display:none}.fiche.open{display:block;position:fixed;inset:0;max-height:none;border-radius:0;z-index:5;background:var(--bg);padding:16px 20px 40px}#x{display:block;margin-bottom:14px}}
+</style>
+<section id="v-flux" class="wrap" hidden>
+<div class="bar">
+<label class="f">Ajoutées<select id="fP"></select></label>
+<label class="f">Note minimale<select id="fK"><option value="0" selected>Toutes les notes</option><option value="5">5 et plus</option><option value="7">7 et plus</option><option value="8">Pépites, 8 et plus</option></select></label>
+<label class="f">Thème<select id="fH"></select></label>
+<label class="f mf">Zone<select id="fZ"><option value="">Toutes</option><option>France</option><option>Europe</option><option>Hors Europe</option></select></label>
+<label class="f mf">Secteur<select id="fS"></select></label>
+<label class="f mf">Stade<select id="fT"></select></label>
+<label class="f mf">Tri<select id="fO"><option value="pn">Note</option><option value="a">Date d'ajout</option><option value="e">Montant</option></select></label>
+<button class="btn plus" type="button" aria-expanded="false">Plus de filtres</button>
+</div>
+<div class="bar" style="padding-top:0"><label class="chk"><input type="checkbox" id="fR" checked>Masquer les levées de plus de 3 mois ou non datées</label><p class="sm mut" id="fN" role="status"></p><button class="btn" data-xl="flux" style="justify-self:end">Exporter en Excel</button></div>
+<div class="duo"><ul class="list" id="fL"></ul><aside class="fiche cote" id="fiche" aria-label="Fiche de la société"></aside></div>
+</section>
+
+<style>
+@media(max-width:800px){.col3{grid-template-columns:1fr}}
+</style>
+<section id="v-pepites" class="wrap" hidden>
+<div class="bar">
+<label class="f">Sociétés<select id="pC"><option value="">Toutes les start-up</option><option value="j">Jeunes, jusqu'à la série B</option><option value="a">Plus avancées</option></select></label>
+<label class="f">Thème<select id="pH"></select></label>
+<label class="f">Zone<select id="pZ"><option value="">Toutes</option><option>France</option><option>Europe</option><option>Hors Europe</option></select></label>
+<label class="f">Tri<select id="pO"><option value="pn">Note</option><option value="l">Date de la levée</option><option value="e">Montant</option></select></label>
+</div>
+<div class="bar" style="padding-top:0;grid-template-columns:1fr auto"><p class="sm mut" id="pN" role="status"></p><button class="btn" data-xl="pep">Exporter en Excel</button></div>
+<div class="duo"><ul class="list" id="pL"></ul><aside class="fiche cote" id="ficheP" aria-label="Fiche de la société"></aside></div>
+</section>
+<section id="v-recherche" class="wrap" hidden>
+<form id="rF" class="rf"><label class="f" for="rQ">Décrivez l'activité recherchée, avec un pays ou un stade si besoin</label><div class="rb"><textarea id="rQ" rows="2" maxlength="400" placeholder="Par exemple : une start-up qui aide les PME à prévoir leur trésorerie avec l'IA"></textarea><button class="btn main">Chercher</button></div></form>
+<div class="rex" id="rE"></div>
+<div class="tools"><p class="sm" id="rS" role="status"></p><button class="btn" id="rX" type="button" hidden>Arrêter</button><button class="btn" id="rXL" data-xl="rech" hidden>Exporter en Excel</button></div>
+<div class="duo" hidden><ul class="list" id="rL"></ul><aside class="fiche cote" id="ficheR" aria-label="Fiche de la société"></aside></div>
+</section>
+
+<style>
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:20px 28px;border-bottom:1px solid var(--line)}.kpi b{display:block;font-size:36px;line-height:1.1;color:var(--tit)}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 48px;padding-block:32px 48px}.g>.full{grid-column:1/-1}.g h2+p{margin:6px 0 16px}
+.cols{display:flex;gap:6px;align-items:flex-end;height:250px;border-bottom:1px solid var(--line)}.cols>div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:2px;height:100%}.cols i{display:block;width:100%;max-width:56px}.cols i:first-of-type{border-radius:4px 4px 0 0}.cols b{font-size:14px}
+.xl{display:flex;gap:6px;font-size:13px;color:var(--mut);padding-top:6px}.xl span{flex:1;text-align:center}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-bottom:12px}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px}
+.hb{display:grid;grid-template-columns:minmax(0,11em) 1fr;gap:4px 14px;align-items:center;width:100%;background:none;border:0;padding:6px 4px;text-align:left;border-radius:8px;min-height:36px;font-size:15px}button.hb:hover{background:var(--soft)}
+.hb .t{display:flex;align-items:center;gap:8px}.hb .t i{height:16px;background:var(--s1);border-radius:0 4px 4px 0;flex:none}.hb .t b{font-size:14px;white-space:nowrap}
+.pair .t+.t i{background:var(--s2)}.pair .bars{display:grid;gap:2px}
+.on{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);padding-top:16px}.on button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;min-height:44px;font-weight:600;color:var(--mut)}.on button[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
+:root{--h1:light-dark(#00625f,#4fb9b4);--h2:light-dark(#fff,#062021);--c1:light-dark(#00908a,#12a19d);--c2:light-dark(#c46a00,#d0781a)}
+.g>.full.kpi{padding-block:0 28px}.g>p.full{max-width:85ch}
+.tw{overflow-x:auto}table.an{font-size:15px}table.an th{padding:8px;vertical-align:bottom}table.an td{padding:9px 8px;font-size:15px}table.an tr[data-z],table.an tr[data-id]{cursor:pointer}table.an tbody tr:not([data-z]):not([data-id]){cursor:default}
+.up{font-weight:700;color:var(--tit)}.dn{font-weight:700;color:var(--c2)}
+.don{margin-top:12px}.don summary{font-size:14px;color:var(--mut)}
+.ret{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:14px}.ret button{display:grid;gap:6px;align-content:start;width:100%;height:100%;text-align:left;background:var(--soft);border:1px solid transparent;border-radius:12px;padding:16px}.ret button:hover{border-color:var(--acc)}.ret b{font-size:17px;line-height:1.35}
+.cols button{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:2px;height:100%;background:none;border:0;padding:0}.cols button:hover i{background:var(--acc)!important}.cols button i{border-radius:4px 4px 0 0}
+.gr{display:grid;gap:2px;font-size:14px;align-items:stretch}.gr button{border:0;min-height:36px;padding:0;font-weight:700}.gr button:hover{outline:2px solid var(--acc)}.gh{color:var(--mut);text-align:center;padding:6px 8px;font-size:13px;align-self:center}.gl{align-self:center;padding:4px 10px 4px 0}.v0{display:grid;place-items:center;color:var(--mut)}
+.pr{display:grid;grid-template-columns:minmax(0,13em) 1fr 5.5em;gap:14px;align-items:center;min-height:40px}.pr b{text-align:right}.pz{position:relative;height:16px;margin-inline:4px}.pz i{position:absolute;inset-block:0;background:var(--s2);border-radius:4px}.pz u{position:absolute;inset-block:-4px;width:3px;margin-left:-1px;background:var(--s1);border-radius:2px}.pl{margin-bottom:10px}
+.pa>span:last-child{display:grid;gap:2px}.pa .t i.c1,.lg .c1,.dz .c1{background:var(--c1)}.pa .t i.c2,.lg .c2,.dz .c2{background:var(--c2)}.pa .t i{height:14px}.lg{display:flex;gap:20px;font-size:14px;margin-bottom:8px}.lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
+.dv button{display:grid;grid-template-columns:minmax(0,14em) 1fr;gap:14px;align-items:center;width:100%;background:none;border:0;text-align:left;min-height:36px;padding:4px;border-radius:8px;font-size:15px}.dv button:hover{background:var(--soft)}.dz{position:relative;height:18px;border-left:0;background:linear-gradient(var(--line),var(--line)) 50% 0/1px 100% no-repeat}.dz i{position:absolute;inset-block:1px}.dz i.cl{opacity:.38}.dz b{position:absolute;font-size:14px;line-height:18px;white-space:nowrap}
+#tG svg{width:100%;height:auto;display:block}#tG svg text{font-size:13px;fill:var(--mut)}.ax{stroke:var(--line)}.zo{fill:var(--s2);opacity:.45}.li{fill:none;stroke:var(--s1);stroke-width:2.5}.pt{fill:var(--s1);stroke:var(--bg);stroke-width:2}
+.det{padding:24px}.dh{display:flex;justify-content:space-between;gap:16px;align-items:start;margin-bottom:14px}
+@media(max-width:800px){.pr{grid-template-columns:minmax(0,7.5em) 1fr 4.5em;gap:8px}.dv button{grid-template-columns:minmax(0,8em) 1fr}.dz b{font-size:12px}table.an td,table.an th{white-space:nowrap}table.an td:first-child{white-space:normal;min-width:9em}}
+.meth{background:var(--soft);border-radius:16px;padding:24px;margin-bottom:56px}.meth li{margin-top:10px;max-width:85ch}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:8px;font-size:14px;z-index:9;white-space:pre-line}
+@media(max-width:800px){.kpi{grid-template-columns:1fr 1fr}.g{grid-template-columns:1fr}.hb{grid-template-columns:minmax(0,8.5em) 1fr}}
+</style>
+<section id="v-tendances" class="wrap" hidden>
+<div class="on" id="tO" role="tablist" aria-label="Analyses"></div>
+<div class="bar" id="tF"><label class="f">Période<select id="tP"><option value="3">3 derniers mois</option><option value="6">6 derniers mois</option><option value="12" selected>12 derniers mois</option></select></label>
+<label class="f">Secteur<select id="tS"></select></label>
+<label class="f">Zone<select id="tZ"><option value="">Toutes</option><option>Europe</option><option>France</option><option>Hors Europe</option></select></label>
+<label class="f">Stade<select id="tT"><option value="">Tous</option><option value="1">Pré-amorçage et amorçage</option><option value="2">Séries A et B</option><option value="3">Série C et au-delà</option></select></label>
+<button class="btn" id="tR">Effacer les filtres</button><button class="btn" data-xl="tend">Exporter en Excel</button></div>
+<div class="g" id="tG" role="tabpanel"></div>
+<details class="meth"><summary><b>Comment ces chiffres sont calculés</b></summary><ul id="tM"></ul></details>
+</section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-bottom:14px}.tools p{margin-right:auto}
+table{border-collapse:collapse;width:100%}th{text-align:left;font-size:14px;color:var(--mut);font-weight:700;border-bottom:2px solid var(--deep2);padding:0}th button{background:none;border:0;padding:10px 8px;font-weight:700;min-height:44px}td{padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}td.n,th.n{text-align:right;white-space:nowrap}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--soft)}td .lk{background:none;border:0;padding:0;font-weight:700;text-align:left}td p{font-size:14px;color:var(--mut);max-width:60ch}
+.pg{display:flex;gap:10px;align-items:center;justify-content:center;padding-block:20px 48px}
+dialog{border:0;border-radius:16px;padding:24px;width:min(680px,94vw);max-height:92vh;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0009}dialog form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}dialog .full{grid-column:1/-1}
+dialog.vf{width:min(820px,96vw);padding:0;background:var(--soft)}dialog.vf .fiche{display:block;position:static;max-height:none;border-radius:0}dialog.vf #x{display:block;margin-bottom:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;z-index:20;max-width:90vw}
+@media(max-width:760px){td,th{font-size:14px}.hm{display:none}#v-base td,#v-base th button{padding-inline:4px}#v-base td.sl,#v-base th.sl{width:36px;padding:0}.sl input{margin:12px 8px}#v-base td{overflow-wrap:anywhere}#v-base td.n{white-space:normal;overflow-wrap:normal}}
+</style>
+<section id="v-base" class="wrap" hidden>
+<div class="bar">
+<label class="f">Recherche<input id="bQ" type="search" placeholder="Mistral, open banking, Index…"></label>
+<label class="f">Base<select id="bB"><option value="n">Opérations de 2026</option><option value="k">dont pépites</option><option value="h">Historique</option><option value="m">Ajouts manuels</option><option value="*">Tout</option><option value="x">Sociétés supprimées</option></select></label>
+<label class="f mf">Thème<select id="bHt"></select></label>
+<label class="f mf">Secteur<select id="bS"></select></label>
+<label class="f mf">Sous-secteur<select id="bU"></select></label>
+<label class="f mf">Pays<select id="bP"></select></label>
+<label class="f mf">Stade<select id="bT"></select></label>
+<label class="f mf">Montant<select id="bM"><option value="">Tous</option><option value="0-5">Moins de 5 M€</option><option value="5-20">5 à 20 M€</option><option value="20-100">20 à 100 M€</option><option value="100-1e9">100 M€ et plus</option></select></label>
+<label class="f mf">Levée datée<select id="bL"><option value="">Toutes dates</option><option value="2027">En 2027</option><option value="2026">En 2026</option><option value="2025">En 2025</option><option value="old">Avant 2025</option><option value="nd">Non datée</option></select></label>
+<label class="f mf">Situation (historique)<select id="bV"><option value="">Toutes</option><option>Levée depuis 2025</option><option>Dernière levée avant 2025</option><option>Levée non datée</option><option>Dans les opérations 2026</option><option>Rachetée</option><option>Cotée</option><option>Fermée</option><option>Pas de levée trouvée</option></select></label>
+<label class="f mf">Note minimale<select id="bK"><option value="0">Toutes</option><option value="5">5 et plus</option><option value="7">7 et plus</option><option value="8">8 et plus</option></select></label>
+<button class="btn plus" type="button" aria-expanded="false">Plus de filtres</button>
+</div>
+<div class="tools"><p id="bN" role="status"></p><button class="btn sup" id="bS1" hidden></button><button class="btn" id="bR">Effacer les filtres</button><button class="btn" id="bX">Exporter en CSV</button><button class="btn" data-xl="base">Exporter en Excel</button><button class="btn main" id="bA">Ajouter une société</button></div>
+<table><thead><tr id="bH"></tr></thead><tbody id="bT0"></tbody></table>
+<div class="pg"><button class="btn" id="pv">Précédent</button><span id="pn"></span><button class="btn" id="nx">Suivant</button></div>
+</section>
+</main>
+<dialog id="dF" class="vf" aria-label="Fiche de la société"></dialog>
+<dialog id="dA" aria-labelledby="dAt"><h2 id="dAt">Ajouter une société</h2>
+<form id="fA">
+<label class="f">Nom (obligatoire)<input id="aN" name="n" required></label>
+<label class="f">Pays<input id="aP" name="p" list="lP"></label><datalist id="lP"></datalist>
+<label class="f full">Description (obligatoire)<textarea id="aD" name="d" rows="3" required></textarea></label>
+<label class="f">Secteur<select id="aS" name="s"></select></label>
+<label class="f">Sous-secteur<select id="aU" name="ss"></select></label>
+<label class="f">Montant levé (en millions)<input id="aM" name="m" type="number" min="0" step="any" inputmode="decimal"></label>
+<label class="f">Devise<select id="aC" name="c"><option>€</option><option>$</option><option>£</option></select></label>
+<label class="f">Stade<select id="aT" name="t"></select></label>
+<label class="f">Mois de l'opération<input id="aL" name="l" type="month"></label>
+<label class="f">Total levé<input id="aTo" name="tot"></label>
+<label class="f">Année de création<input id="aY" name="an" type="number" min="1900" max="2030"></label>
+<label class="f full">Investisseurs<input id="aI" name="i"></label>
+<label class="f full">Clients notables<input id="aCl" name="cl"></label>
+<label class="f full">Site web<input id="aW" name="w"></label>
+<button type="button" class="btn" id="aX">Annuler</button><button class="btn main">Enregistrer</button>
+</form></dialog>
+<div id="tip" hidden></div><div id="toast" role="status" hidden></div>
+<div id="maj" hidden role="status"><span id="majT"></span><button id="majB" class="btn">Télécharger</button></div>
+<p class="wrap hc"><span id="hcD"></span> <button id="hcB" type="button">Vérifier les mises à jour</button> <span id="hcE" role="status"></span><br>Vos notes et suppressions faites ici restent sur ce téléphone.</p>
+<nav aria-label="Vues"><a href="#accueil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Accueil</a><a href="#flux"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Levées</a><a href="#pepites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6L12 16.7 6.7 19.6l1.1-6L3.4 9.4l6-.8z"/></svg>Pépites</a><a href="#recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l5 5"/></svg>Recherche</a><a href="#tendances"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18l5-6 4 3 7-9M15 6h5v5"/></svg>Tendances</a><a href="#base"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Base</a></nav>
+</div>
+<script src="mobile.js"></script>
+</body>
+</html>

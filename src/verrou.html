@@ -1,0 +1,27 @@
+<style>
+#verrou{min-height:100dvh;background:var(--deep);color:#fff;display:grid;place-items:center;padding:calc(24px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom))}
+#verrou>div{width:min(100%,400px)}#verrou svg{width:56px;height:56px}#verrou h1{font-size:34px;line-height:1.08;margin:18px 0 10px}#verrou p{color:#c9e0dd}
+#vI{border:1px solid #ffffff55;border-radius:14px;padding:16px;margin-top:22px}#vI b{display:block;margin-bottom:4px;color:#fff}
+#vF{margin-top:24px;display:grid;gap:12px}#vF input{font:inherit;font-size:17px;min-height:52px;border:0;border-radius:12px;padding:10px 16px;background:#fff;color:#111;width:100%}
+#vF button,#vP{font:inherit;font-weight:700;min-height:52px;border:0;border-radius:12px;background:#d6eb99;color:#1b2b00;width:100%;cursor:pointer}#vP{margin-top:12px;min-height:44px}#vF button:disabled{opacity:.75}#vG{width:100%;height:6px;accent-color:#d6eb99}#vE{min-height:1.5em;color:#ffd9cf!important;font-weight:600}
+#appli>nav{position:fixed;inset:auto 0 0;z-index:4;display:grid;grid-template-columns:repeat(6,1fr);gap:0;overflow:visible;background:var(--bg);border-top:1px solid var(--line);padding:4px max(6px,env(safe-area-inset-right)) calc(4px + env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left))}
+#appli>nav a{display:grid;justify-items:center;gap:2px;font-size:11.5px;min-width:0;line-height:1.2;color:var(--mut);padding:6px 0;min-height:50px;border-radius:10px}#appli>nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#appli>nav a[aria-current]{background:none;color:var(--tit);font-weight:700}#appli>nav a[aria-current] svg{stroke-width:2.6}
+#appli{padding-bottom:calc(76px + env(safe-area-inset-bottom))}#appli header .wrap{padding-top:calc(12px + env(safe-area-inset-top))}
+.fiche.open{padding-top:calc(16px + env(safe-area-inset-top))!important;padding-bottom:calc(40px + env(safe-area-inset-bottom))!important}
+#appli #toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+#maj{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:4;max-width:520px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--deep);color:#fff;border-radius:14px;padding:12px 14px;font-size:15px}#maj .btn{flex:none;background:#d6eb99;color:#1b2b00;border:0}
+.hc{font-size:14px;color:var(--mut);padding-block:8px 24px}.hc button{font:inherit;background:none;border:0;padding:10px 4px;color:var(--tit);text-decoration:underline;cursor:pointer}
+@media(max-width:700px){#appli .it{grid-template-columns:52px minmax(0,1fr)}#appli .it .r{min-width:0}#appli .it .nl>span{min-width:0}#appli .it .nl{min-width:0;overflow-wrap:anywhere}#appli .it>*{min-width:0}#appli .fiche h2{font-size:23px;overflow-wrap:anywhere}#appli .fiche .big{font-size:38px}#appli .hero{padding-block:6px 20px}#appli .hero p{font-size:15px;line-height:1.4;margin-top:6px}}
+button,a,input,select{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+</style>
+<section id="verrou" hidden><div>
+<svg viewBox="0 0 26 26" aria-hidden="true"><path d="M5 2h8l9 11-9 11H5l9-11z" fill="#d6eb99"/></svg>
+<h1>Veille Capital Innovation</h1>
+<p>Toute la base sur ce téléphone, même sans réseau.</p>
+<div id="vI"><b>Installez d'abord l'app</b>
+<p id="vS">Dans Safari, touchez Partager puis « Sur l'écran d'accueil ». Ouvrez ensuite Veille depuis son icône et entrez le code là-bas.</p>
+<p id="vA">Dans le menu de Chrome, choisissez « Ajouter à l'écran d'accueil ». Ouvrez ensuite Veille depuis son icône.</p>
+<button id="vP" type="button" hidden>Installer</button></div>
+<form id="vF"><label for="vC">Code d'accès</label><input id="vC" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" required><button id="vB">Ouvrir</button><progress id="vG" max="1" value="0" hidden></progress><p id="vE" role="alert"></p></form>
+</div></section>
