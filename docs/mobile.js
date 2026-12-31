@@ -65,7 +65,7 @@ const nouveau=async(m,dit)=>{const b=$('hcB');if(!navigator.onLine){if(dit)$('hc
     $('majB').onclick=async()=>{const x=$('majB');x.disabled=true;try{const d=await telecharge(v,parts,p=>x.textContent=Math.round(p*100)+' %');const k=await lit('cle');x.textContent='Installation';try{await range(v,d,k)}catch{verrou('Le code a changé. Entrez le nouveau.');return}location.reload()}catch{x.disabled=false;x.textContent='Réessayer'}};
   }catch{if(dit)$('hcE').textContent='La vérification a échoué. Réessayez plus tard.'}};
 
-const verrou=t=>{$('verrou').hidden=false;$('appli').hidden=true;$('vI').hidden=seul;$('vA').hidden=ios;$('vS').hidden=!ios;if(t)$('vE').textContent=t};
+const verrou=t=>{$('verrou').hidden=false;$('appli').hidden=true;$('vI').hidden=seul;$('vA').hidden=ios;$('vS').hidden=!ios;$('vF').hidden=ios&&!seul;if(/CriOS/.test(navigator.userAgent))$('vN').textContent='Dans Chrome, touchez le bouton Partager à droite de l\'adresse';if(t)$('vE').textContent=t};
 let inst=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();inst=e;$('vP').hidden=false});
 $('vP').onclick=()=>inst?.prompt();
 $('hcB').onclick=async()=>{$('hcE').textContent='Vérification.';nouveau(await meta(),true)};
@@ -77,5 +77,5 @@ $('vF').addEventListener('submit',async e=>{e.preventDefault();const b=$('vB'),e
     await met('cle',k);$('vC').value='';await actif();await lance()
   }catch(x){err.textContent=x.message||'L\'installation a échoué. Réessayez.'}
   b.disabled=false;b.textContent='Ouvrir';pr.hidden=true});
-(async()=>{try{if(typeof DecompressionStream==='undefined'||!crypto.subtle)throw Error('Ce navigateur est trop ancien. Il faut iOS 16.4 ou une version récente de Chrome.');const m=await meta();if(m){await actif();await lance()}else{verrou();await actif()}}catch(x){verrou(x.message)}})();
+(async()=>{if(ios&&!seul){verrou();return}try{if(typeof DecompressionStream==='undefined'||!crypto.subtle)throw Error('Ce navigateur est trop ancien. Il faut iOS 16.4 ou une version récente de Chrome.');const m=await meta();if(m){await actif();await lance()}else{verrou();await actif()}}catch(x){verrou(x.message)}})();
 }
